@@ -1,0 +1,26 @@
+{
+  "name": "us-nsf-research-grant-leads-monitor",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Structured US National Science Foundation (NSF) research grant and tech-transfer funding leads with Principal Investigator names, emails, awardee institutions, obligated funding, and abstracts from the official NSF Award Search API.",
+  "author": "OrbitGuard Labs",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "npm run build && node dist/main.js",
+    "start:dev": "tsx src/main.ts",
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "apify": "^3.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ajv": "^8.17.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

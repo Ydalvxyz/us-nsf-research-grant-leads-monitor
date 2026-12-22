@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "us-nsf-research-grant-leads-monitor",
+  "title": "US NSF Research & Tech Transfer Grant Leads Monitor",
+  "description": "Structured US National Science Foundation (NSF) grant award leads with Principal Investigator names, PI emails, awardee institutions, obligated USD amounts, directorates, and project abstracts from the official NSF Award Search API.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "ts-start",
+    "generatedBy": "OrbitGuard Labs"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json",
+    "keyValueStore": "./key_value_store_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

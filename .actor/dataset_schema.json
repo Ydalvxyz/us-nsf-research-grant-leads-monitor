@@ -1,0 +1,227 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "required": [
+      "recordId",
+      "source",
+      "awardId",
+      "title",
+      "awardeeName",
+      "awardDate",
+      "sourceUrl",
+      "scrapedAt"
+    ],
+    "properties": {
+      "recordId": {
+        "type": "string"
+      },
+      "source": {
+        "type": "string"
+      },
+      "awardId": {
+        "type": "string"
+      },
+      "title": {
+        "type": "string"
+      },
+      "awardeeName": {
+        "type": "string"
+      },
+      "awardeeCity": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "awardeeState": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "awardeeZip": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "awardeePhone": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "ueiNumber": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "piName": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "piEmail": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "programOfficerName": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "programOfficerEmail": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "directorateCode": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "directorateName": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "divisionCode": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "programName": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "transactionType": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "obligatedAmountUsd": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "estimatedTotalAmountUsd": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "awardDate": {
+        "type": "string"
+      },
+      "startDate": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "expirationDate": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "abstractText": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "sourceUrl": {
+        "type": "string"
+      },
+      "scrapedAt": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "NSF Grant Leads Overview",
+      "transformation": {
+        "fields": [
+          "awardDate",
+          "awardId",
+          "title",
+          "awardeeName",
+          "awardeeState",
+          "piName",
+          "piEmail",
+          "obligatedAmountUsd",
+          "directorateCode",
+          "programName",
+          "sourceUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "awardDate": {
+            "label": "Award Date",
+            "format": "text"
+          },
+          "awardId": {
+            "label": "Award #",
+            "format": "text"
+          },
+          "title": {
+            "label": "Project Title",
+            "format": "text"
+          },
+          "awardeeName": {
+            "label": "Institution",
+            "format": "text"
+          },
+          "awardeeState": {
+            "label": "State",
+            "format": "text"
+          },
+          "piName": {
+            "label": "Principal Investigator",
+            "format": "text"
+          },
+          "piEmail": {
+            "label": "PI Email",
+            "format": "text"
+          },
+          "obligatedAmountUsd": {
+            "label": "Obligated ($)",
+            "format": "number"
+          },
+          "directorateCode": {
+            "label": "Directorate",
+            "format": "text"
+          },
+          "programName": {
+            "label": "Program",
+            "format": "text"
+          },
+          "sourceUrl": {
+            "label": "NSF URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

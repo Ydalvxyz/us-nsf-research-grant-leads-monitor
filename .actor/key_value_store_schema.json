@@ -1,0 +1,15 @@
+{
+  "actorKeyValueStoreSchemaVersion": 1,
+  "title": "US NSF Grant Leads Monitor Key-Value Store",
+  "description": "Key-value store containing the structured RUN_SUMMARY JSON report.",
+  "collections": {
+    "runSummary": {
+      "title": "Run Summary",
+      "description": "Summary statistics for the latest NSF grant monitor run.",
+      "key": "RUN_SUMMARY",
+      "contentTypes": [
+        "application/json"
+      ]
+    }
+  }
+}

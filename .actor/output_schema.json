@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "US NSF Research & Tech Transfer Grant Leads Monitor Output",
+  "description": "Normalized NSF research grant leads and run summary metrics.",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "NSF Grant Leads Dataset",
+      "description": "Dataset containing normalized US NSF research grant awards with PI contacts and funding amounts.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "runSummary": {
+      "type": "string",
+      "title": "Run Summary",
+      "description": "JSON summary of fetched count, emitted count, total obligated USD, and applied filters.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/RUN_SUMMARY"
+    }
+  }
+}

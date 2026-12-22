@@ -1,0 +1,57 @@
+{
+  "title": "US NSF Research & Tech Transfer Grant Leads Monitor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keywords": {
+      "title": "Keywords",
+      "type": "array",
+      "description": "Optional case-insensitive keywords matched against grant title, abstract, program name, and awardee institution (e.g. robotics, CRISPR, quantum, semiconductor, AI).",
+      "items": {
+        "type": "string"
+      },
+      "editor": "stringList",
+      "prefill": []
+    },
+    "states": {
+      "title": "Awardee US States",
+      "type": "array",
+      "description": "Optional 2-letter US state codes (e.g. CA, MA, NY, TX).",
+      "items": {
+        "type": "string"
+      },
+      "editor": "stringList",
+      "prefill": []
+    },
+    "directorates": {
+      "title": "NSF Directorate Codes",
+      "type": "array",
+      "description": "Optional NSF directorate abbreviations (e.g. CISE, ENG, BIO, MPS, GEO, SBE, TIP, EDU).",
+      "items": {
+        "type": "string"
+      },
+      "editor": "stringList",
+      "prefill": []
+    },
+    "minAmountUsd": {
+      "title": "Minimum Obligated Amount (USD)",
+      "type": "integer",
+      "description": "Optional minimum obligated funding amount in USD (e.g. 250000).",
+      "minimum": 0
+    },
+    "sinceDate": {
+      "title": "Award Date Since (YYYY-MM-DD)",
+      "type": "string",
+      "description": "Only fetch NSF awards announced on or after this ISO date (YYYY-MM-DD). Defaults to the last 90 days.",
+      "editor": "textfield"
+    },
+    "maxItems": {
+      "title": "Max Items",
+      "type": "integer",
+      "description": "Maximum total NSF grant leads to emit (1 to 1000).",
+      "default": 60,
+      "minimum": 1,
+      "maximum": 1000
+    }
+  }
+}
