@@ -7,9 +7,6 @@
       "title": "Keywords",
       "type": "array",
       "description": "Optional case-insensitive keywords matched against grant title, abstract, program name, and awardee institution (e.g. robotics, CRISPR, quantum, semiconductor, AI).",
-      "items": {
-        "type": "string"
-      },
       "editor": "stringList",
       "prefill": []
     },
@@ -17,9 +14,6 @@
       "title": "Awardee US States",
       "type": "array",
       "description": "Optional 2-letter US state codes (e.g. CA, MA, NY, TX).",
-      "items": {
-        "type": "string"
-      },
       "editor": "stringList",
       "prefill": []
     },
@@ -27,9 +21,6 @@
       "title": "NSF Directorate Codes",
       "type": "array",
       "description": "Optional NSF directorate abbreviations (e.g. CISE, ENG, BIO, MPS, GEO, SBE, TIP, EDU).",
-      "items": {
-        "type": "string"
-      },
       "editor": "stringList",
       "prefill": []
     },
@@ -37,7 +28,8 @@
       "title": "Minimum Obligated Amount (USD)",
       "type": "integer",
       "description": "Optional minimum obligated funding amount in USD (e.g. 250000).",
-      "minimum": 0
+      "minimum": 0,
+      "editor": "number"
     },
     "sinceDate": {
       "title": "Award Date Since (YYYY-MM-DD)",
@@ -51,7 +43,8 @@
       "description": "Maximum total NSF grant leads to emit (1 to 1000).",
       "default": 60,
       "minimum": 1,
-      "maximum": 1000
+      "maximum": 1000,
+      "editor": "number"
     }
   }
 }
